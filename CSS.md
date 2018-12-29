@@ -1,0 +1,49 @@
+How CSS works:
+```
+/* tipo de selector{
+  propiedad: valor;
+  propiedad-2: valor2;
+} */
+
+/* selector universal */
+*{
+  border: 1px solid red;
+  margin: 10px;
+}
+
+/* selector de etiqueta */
+header{
+  background: blue;
+}
+
+section {
+  background: purple;
+}
+
+/* selectro descendente */
+article h3{
+  color: green;
+}
+
+/* selectores de clase */
+.title-a{
+  background: yellow;
+}
+
+.title-b{
+  background: salmon;
+}
+
+/* selector de id */
+#header{
+  border: 3px solid black;
+}
+
+#portada{
+  border: 3px solid orange;
+}
+
+#guitarras{
+border: 3px solid brown;
+}
+```
